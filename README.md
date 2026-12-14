@@ -8,6 +8,8 @@ This project asks a practical model-risk question: **why can an option be priced
 
 [Live dashboard](https://thvh2006.github.io/options-volatility-hedging-lab/) · [Technical report](outputs/P5_Technical_Report.pdf) · [Download Excel](outputs/P5_Options_Research_Model.xlsx?raw=true) · [Notebook](notebooks/01_foundation_walkthrough.ipynb) · [Download source package](outputs/P5_Options_Research_Foundation_2026-11-26.zip?raw=true)
 
+![Hedge error by rebalance interval and realised volatility](assets/hedge-error-by-rebalance.svg)
+
 > All prices, paths and cost experiments in this release are synthetic. The results describe numerical implementation and hedge error under stated assumptions. They are not an observed-market backtest or an investment track record.
 
 ## Why this project
